@@ -1,0 +1,19 @@
+REPO: justixchef-privacy
+URL final: https://damiantorresr.github.io/justixchef-privacy/
+
+QUE SUBIR
+  Solo index.html, en la raiz del repo.
+
+PASOS
+  1. github.com  ->  New repository
+  2. Nombre EXACTO: justixchef-privacy     (publico)
+  3. Add file -> Upload files -> arrastra index.html
+  4. Commit changes
+  5. Settings -> Pages -> Source: Deploy from a branch
+     Branch: main  /  (root)  -> Save
+  6. Esperar 1-2 minutos y abrir la URL de arriba
+
+ESTA URL VA EN TRES LADOS
+  - Play Console, ficha de la app, campo "Politica de privacidad"
+  - lib/premium_chef.dart, constante kUrlPrivacidad
+  - La pagina https://damiantorresr.github.io/justixchef/ (ya enlazada)
